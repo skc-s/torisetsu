@@ -1,6 +1,6 @@
 // Service Worker: アプリ本体をキャッシュしてオフラインでも動かす。
 // 中身を更新したら CACHE のバージョン番号を上げること(古いキャッシュは自動で消える)。
-const CACHE = "torisetsu-v1";
+const CACHE = "torisetsu-v2";
 const ASSETS = [
   "./",
   "./index.html",
