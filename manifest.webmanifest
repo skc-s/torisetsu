@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "自分の取扱説明書",
+  "short_name": "取扱説明書",
+  "description": "10問に答えるだけで、あなた専用の取扱説明書が完成。ふたりで相性チェックもできる診断アプリ。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf6fb",
+  "theme_color": "#ffc9df",
+  "categories": ["entertainment", "lifestyle"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
